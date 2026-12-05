@@ -16,9 +16,9 @@ Typography is Noto Sans throughout.
 | :--: |
 | ![folders](Media/2.png) |
 
-| Terminal |
+| Multi-window workspace layout |
 | :--: |
-| ![terminal](Media/3.png) |
+| ![workspace](Media/3.png) |
 
 | Omarchy menu | Application menu |
 | :--: | :--: |
