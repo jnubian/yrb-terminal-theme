@@ -1,0 +1,40 @@
+# Ideagrey — updated to the YRB Radio terminal look (yrbmag.com/radio)
+# Pure black, phosphor green text, sparse signal accents (red / yellow / blue).
+# Palette: --bg #000000, --panel #050505, --green #39ff6a,
+#          --green-bright #c8ffd9, --green-dim #1f7d3a, --green-faint #0e3d1c.
+# Terminal typeface: Share Tech Mono; VT323 installed for retro accents.
+
+mode = "dark"
+
+accent = "#39ff6a"
+selection = "#0e3d1c"
+muted = "#1f7d3a"
+
+background = "#000000"
+dark_background = "#050505"
+darker_background = "#020a04"
+lighter_background = "#0e3d1c"
+
+foreground = "#39ff6a"
+dark_foreground = "#1f7d3a"
+light_foreground = "#c8ffd9"
+bright_foreground = "#ffffff"
+
+hyprland_active_border = "rgba(39ff6aee) rgba(c8ffd9ee) 45deg"
+hyprland_inactive_border = "rgba(1f7d3aaa)"
+
+red = "#ff3b3b"
+yellow = "#ffd93b"
+orange = "#ff5a5a"
+green = "#39ff6a"
+cyan = "#5dff8a"
+blue = "#3b82ff"
+magenta = "#b9ffcc"
+brown = "#1f7d3a"
+
+bright_red = "#ff5a5a"
+bright_yellow = "#ffe27a"
+bright_green = "#b9ffcc"
+bright_cyan = "#c8ffd9"
+bright_blue = "#7cb4ff"
+bright_magenta = "#d7ffe3"

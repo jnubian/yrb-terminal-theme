@@ -1,0 +1,52 @@
+# YRB Terminal Theme
+
+A stylish, modern Omarchy theme inspired by YRB Radio.
+
+A dark, minimal terminal aesthetic: phosphor green on near-black, white shell text,
+green window borders, blue folder icons, and a rotating listener-globe wallpaper.
+Typography is Noto Sans throughout.
+
+## Gallery
+
+| Clean desktop with floating windows |
+| :--: |
+| ![desktop](Media/1.png) |
+
+| Files with blue folder icons |
+| :--: |
+| ![folders](Media/2.png) |
+
+| Terminal |
+| :--: |
+| ![terminal](Media/3.png) |
+
+| Omarchy menu | Application menu |
+| :--: | :--: |
+| ![omarchy-menu](Media/omarchy-menu.png) | ![app-menu](Media/app-menu.png) |
+
+## Installation
+
+Install with the Omarchy CLI:
+
+```bash
+omarchy theme install https://github.com/jnubian/yrb-terminal-theme
+omarchy theme set "yrb terminal theme"
+```
+
+Or run the bundled helper:
+
+```bash
+./install.sh
+```
+
+## What's included
+
+- `colors.toml` — full palette (base colors, ANSI colors, Hyprland border gradients)
+- `shell.toml` — white menu and bar surface text
+- `icons.theme` — Yaru-blue folder icons
+- `backgrounds/` — rotating globe wallpaper plus the alternate wallpaper
+- `Media/` — gallery screenshots
+
+## License
+
+MIT — see [LICENSE](LICENSE).
