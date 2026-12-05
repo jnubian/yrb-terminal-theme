@@ -47,6 +47,19 @@ Or run the bundled helper:
 - `backgrounds/` — rotating globe wallpaper plus the alternate wallpaper
 - `Media/` — gallery screenshots
 
+## Uninstall
+
+```bash
+omarchy theme remove yrb-terminal
+```
+
+Or run the bundled helper, which switches to a stock theme first if YRB Terminal
+is currently active:
+
+```bash
+./uninstall.sh
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
