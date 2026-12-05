@@ -1,6 +1,6 @@
 # YRB Terminal Theme
 
-A stylish, modern Omarchy theme inspired by YRB Radio.
+A stylish, modern Omarchy theme inspired by [YRB Radio](https://yrbmag.com/radio).
 
 A dark, minimal terminal aesthetic: phosphor green on near-black, white shell text,
 green window borders, blue folder icons, and a rotating listener-globe wallpaper.
