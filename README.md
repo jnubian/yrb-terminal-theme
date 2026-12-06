@@ -30,8 +30,13 @@ Install with the Omarchy CLI:
 
 ```bash
 omarchy theme install https://github.com/jnubian/yrb-terminal-theme
-omarchy theme set "yrb terminal theme"
+omarchy theme set "yrb terminal"
 ```
+
+> **Note:** Omarchy strips the `-theme` suffix from the repository name when it
+> clones, so the installed theme directory is `yrb-terminal`. Use `yrb terminal`
+> (not `yrb terminal theme`) with `omarchy theme set`, or pick it from
+> `omarchy theme switcher`.
 
 Or run the bundled helper:
 
