@@ -15,10 +15,10 @@ dark_background = "#050505"
 darker_background = "#020a04"
 lighter_background = "#0e3d1c"
 
-foreground = "#39ff6a"
+foreground = "#ffffff"
 dark_foreground = "#1f7d3a"
 light_foreground = "#c8ffd9"
-bright_foreground = "#ffffff"
+bright_foreground = "#39ff6a"
 
 hyprland_active_border = "rgba(39ff6aee) rgba(c8ffd9ee) 45deg"
 hyprland_inactive_border = "rgba(1f7d3aaa)"
